@@ -144,3 +144,5 @@ region_stats["avg_order_value"] = (
 )
 
 print(region_stats)
+
+# South had the most orders, and North had the highest average order value.
