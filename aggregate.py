@@ -81,4 +81,26 @@ elif mean_order < median_order:
 else:
     print("The distribution is approximately symmetric.")
 
-# The distribution is right skewed bc the mean ($409.32) is much higher than the median ($144.99), which shows that a few large orders increase the average and make the median a better measure of a typical order.
+# The distribution is right skewed because the mean ($409.32) is much higher than the median ($144.99), which shows that a few large orders increase the average and make the median a better measure of a typical order.
+
+# --- Exercise 4 ---
+# Q4: Which product category generates the most revenue?
+
+# A bar chart is appropriate because it compares revenue across different categories.
+
+category_revenue = df.groupby("category")["revenue"].sum()
+
+category_revenue = category_revenue.sort_values(ascending=False)
+
+category_revenue.plot(
+    kind="bar",
+    color="purple"
+)
+
+plt.title("Revenue by Product Category")
+plt.xlabel("Category")
+plt.ylabel("Revenue ($)")
+
+plt.savefig("charts/q4_custom.png")
+
+plt.show()
