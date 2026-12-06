@@ -1,3 +1,11 @@
+# Reflection Questions
+# 1.) Yes, my charts all seem to have a clear title and are labled properly which would make the main finding easy to understand.
+# 2.) South generated $605,454.95 in revenue, making it the highest-performing region.
+# Month 12 had the highest revenue and was 26.5% above the monthly average.
+# The median order size was $144.99 while the mean was $409.32, showing that some large orders increased the average.
+# 3.) The main thing that felt difficult to me was interpreting the results from my code. This labe helped me practice my data analysis skills that are needed for the final capstone project.
+
+
 # --- Exercise 1 ---
 # Q1: Which region makes the most revenue?
 
