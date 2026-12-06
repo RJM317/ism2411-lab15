@@ -104,3 +104,4 @@ plt.ylabel("Revenue ($)")
 plt.savefig("charts/q4_custom.png")
 
 plt.show()
+print(df.columns)
