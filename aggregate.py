@@ -56,3 +56,27 @@ print(
     f"Month {peak_month} had the highest revenue and was "
     f"{percent_above:.1f}% above the monthly average."
 )
+
+# --- Exercise 3 ---
+# Q3: What does the distribution of order revenue look like?
+
+plt.hist(df["revenue"], bins=20, color="orange")
+plt.title("Order Revenue Distribution")
+plt.xlabel("Revenue ($)")
+plt.ylabel("Number of Orders")
+
+plt.savefig("charts/q3_order_distribution.png")
+plt.show()
+
+mean_order = df["revenue"].mean()
+median_order = df["revenue"].median()
+
+print(f"Mean order size: ${mean_order:.2f}")
+print(f"Median order size: ${median_order:.2f}")
+
+if mean_order > median_order:
+    print("The distribution is right-skewed. Large orders pull the mean higher than the median, so the median may better represent a typical order.")
+elif mean_order < median_order:
+    print("The distribution is left-skewed.")
+else:
+    print("The distribution is approximately symmetric.")
