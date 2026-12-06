@@ -121,3 +121,5 @@ plt.ylabel("Revenue ($)")
 
 plt.show()
 
+# Seaborn automatically gives the chart a cleaner style and requires less formatting.
+
