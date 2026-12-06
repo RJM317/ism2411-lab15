@@ -131,3 +131,16 @@ region_stats = df.groupby("region").agg({
 })
 
 print(region_stats)
+
+# Region	Revenue	Orders
+# East	308,161.67	897
+# North	474,879.66	1046
+# South	605,454.95	1465
+# West	494,539.65	1179
+
+region_stats["avg_order_value"] = (
+    region_stats[("revenue", "sum")]
+    / region_stats[("revenue", "count")]
+)
+
+print(region_stats)
