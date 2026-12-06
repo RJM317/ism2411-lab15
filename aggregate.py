@@ -28,9 +28,11 @@ print("The South region generated the most revenue with $605,454.95.")
 # --- Exercise 2 ---
 # Q2: How does revenue change throughout the year?
 
+df["order_date"] = pd.to_datetime(df["order_date"], errors="coerce")
 df["month"] = df["order_date"].dt.month
 
 monthly_revenue = df.groupby("month")["revenue"].sum()
+
 monthly_revenue.plot(
     kind="line",
     marker="o",
@@ -40,21 +42,15 @@ monthly_revenue.plot(
 plt.title("Monthly Revenue Trend")
 plt.xlabel("Month")
 plt.ylabel("Revenue ($)")
-
 plt.xticks(range(1, 13))
 
 plt.savefig("charts/q2_monthly_trend.png")
-
 plt.show()
 
 peak_month = monthly_revenue.idxmax()
 peak_revenue = monthly_revenue.max()
 average_revenue = monthly_revenue.mean()
-
-percent_above = (
-    (peak_revenue - average_revenue)
-    / average_revenue
-) * 100
+percent_above = ((peak_revenue - average_revenue) / average_revenue) * 100
 
 print(
     f"Month {peak_month} had the highest revenue and was "
