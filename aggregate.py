@@ -106,3 +106,17 @@ plt.savefig("charts/q4_custom.png")
 
 plt.show()
 
+# --- Exercise 5 ---
+plt.figure(figsize=(8,5))
+
+sns.barplot(
+    x=revenue_by_region.index,
+    y=revenue_by_region.values
+)
+
+plt.title("Revenue by Region (Seaborn)")
+plt.xlabel("Region")
+plt.ylabel("Revenue ($)")
+
+plt.show()
+
