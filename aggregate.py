@@ -123,3 +123,11 @@ plt.show()
 
 # Seaborn automatically gives the chart a cleaner style and requires less formatting.
 
+# --- Exercise 6 ---
+# Which region has the most orders and highest average order value?
+
+region_stats = df.groupby("region").agg({
+    "revenue": ["sum", "count"]
+})
+
+print(region_stats)
