@@ -5,6 +5,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 df = pd.read_csv("data/clean_sales.csv")
+print(df.columns)
 
 revenue_by_region = df.groupby("region")["revenue"].sum()
 
@@ -104,4 +105,4 @@ plt.ylabel("Revenue ($)")
 plt.savefig("charts/q4_custom.png")
 
 plt.show()
-print(df.columns)
+
