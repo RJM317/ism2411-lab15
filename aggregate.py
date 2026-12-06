@@ -22,3 +22,8 @@ plt.show()
 
 print("Top region:")
 print(revenue_by_region.head(1))
+
+print("The South region generated the most revenue with $605,454.95.")
+
+# --- Exercise 2 ---
+
