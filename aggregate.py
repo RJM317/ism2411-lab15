@@ -80,3 +80,5 @@ elif mean_order < median_order:
     print("The distribution is left-skewed.")
 else:
     print("The distribution is approximately symmetric.")
+
+# The distribution is right skewed bc the mean ($409.32) is much higher than the median ($144.99), which shows that a few large orders increase the average and make the median a better measure of a typical order.
