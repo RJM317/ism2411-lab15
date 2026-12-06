@@ -5,7 +5,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 df = pd.read_csv("data/clean_sales.csv")
-print(df.columns)
+
 
 revenue_by_region = df.groupby("region")["revenue"].sum()
 
@@ -89,7 +89,7 @@ else:
 
 # A bar chart is appropriate because it compares revenue across different categories.
 
-category_revenue = df.groupby("category")["revenue"].sum()
+category_revenue = df.groupby("product_category")["revenue"].sum()
 
 category_revenue = category_revenue.sort_values(ascending=False)
 
@@ -99,7 +99,7 @@ category_revenue.plot(
 )
 
 plt.title("Revenue by Product Category")
-plt.xlabel("Category")
+plt.xlabel("Product Category")
 plt.ylabel("Revenue ($)")
 
 plt.savefig("charts/q4_custom.png")
